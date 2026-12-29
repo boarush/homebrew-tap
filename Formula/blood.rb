@@ -2,6 +2,7 @@ class Blood < Formula
   desc "Compiler and toolchain for the Blood programming language"
   homepage "https://blood-lang.org/"
   license "MIT"
+  revision 1
 
   livecheck do
     url :stable
@@ -40,6 +41,8 @@ class Blood < Formula
         bin.install_symlink libexec/tool
       end
     end
+
+    generate_completions_from_executable bin/"blood-dev", "--completions"
   end
 
   test do
