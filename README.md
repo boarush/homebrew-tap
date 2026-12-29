@@ -1,18 +1,22 @@
 # boarush/tap
 
 Personal [Homebrew tap](https://docs.brew.sh/Taps) for command-line tools and apps.
-No packages have been added yet.
 
-## Install
+## Blood
 
-Once the tap is published on GitHub, install a package by its full name:
+Install the [Blood](https://blood-lang.org/) compiler, standard library and
+`blood-dev` from the [official releases](https://github.com/anomalyco/blood/releases):
 
 ```sh
-brew install boarush/tap/<formula>
-brew install --cask boarush/tap/<cask>
+brew install boarush/tap/blood
+blood new hello && cd hello
+blood test
+blood run
 ```
 
-Alternatively, run `brew tap boarush/tap` once and install packages by name.
+Supports Apple Silicon on macOS 15+ with Xcode Command Line Tools, and Linux
+on x86-64 or ARM64 with glibc 2.27+. See [upstream requirements](https://github.com/anomalyco/blood#get-started)
+for CPU details. Use `brew upgrade boarush/tap/blood` to update the Homebrew installation.
 
 ## Add a package
 
